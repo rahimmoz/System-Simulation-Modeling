@@ -19,7 +19,8 @@ This repository contains the mathematical plant model, the control logic, and th
 ## 📸 System Architecture
 *(Note: Recruiters reviewing this repository may not have MATLAB installed. Below is a snapshot of the Simulink block diagram and the system's step response.)*
 
-> **[ACTION REQUIRED: Take a screenshot of your Simulink block diagram and a screenshot of your final graph/plot. Save them in your repo and add the image links here, e.g., `![Simulink Model](simulink_screenshot.png)`]**
+**[Simulink Model](model.png)`]**
+**[stepresponse Model](stepresponse.png)`]**
 
 ## 🚀 How to Run the Simulation
 
@@ -27,4 +28,15 @@ This repository contains the mathematical plant model, the control logic, and th
    ```bash
    git clone [https://github.com/rahimmoz/](https://github.com/rahimmoz/)[System-Simulation-Modeling].git
 
-!
+1. **Open MATLAB** and navigate to the cloned directory.
+2. **Initialize the parameters:**
+   Run the setup script in the MATLAB command window to load all variables into the workspace:
+   ```matlab
+   run('setup_parameters.m')
+Launch Simulink:
+Open control.slx or simmodel.slx directly from the MATLAB workspace.
+
+Run the Simulation:
+Click the Run button in the Simulink toolbar. Open the Scope block to view the system's real-time response, overshoot, and settling time.
+
+For a full mathematical breakdown and theoretical justification, please refer to the attached Report of my solution.pdf.
