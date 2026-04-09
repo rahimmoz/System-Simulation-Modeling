@@ -20,6 +20,7 @@ This repository contains the mathematical plant model, the control logic, and th
 *(Note: Recruiters reviewing this repository may not have MATLAB installed. Below is a snapshot of the Simulink block diagram and the system's step response.)*
 
 **[Simulink Model](model.png)`]**
+
 **[stepresponse Model](stepresponse.png)`]**
 
 ## 🚀 How to Run the Simulation
