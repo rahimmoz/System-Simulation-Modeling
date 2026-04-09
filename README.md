@@ -18,8 +18,10 @@ This repository contains the mathematical plant model, the control logic, and th
 
 ## 📸 System Architecture
 *(Note: Recruiters reviewing this repository may not have MATLAB installed. Below is a snapshot of the Simulink block diagram and the system's step response.)*
+
 <img width="940" height="674" alt="image" src="https://github.com/user-attachments/assets/aef49e81-333a-43f9-a254-c3c010327f92" />
 **[Simulink Model](model.png)**
+
 <img width="940" height="305" alt="image" src="https://github.com/user-attachments/assets/377b82c1-ba51-470e-b4ce-78ca3625cd6c" />
 **[stepresponse Model](stepresponse.png)**
 
